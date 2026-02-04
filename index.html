@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE Fashion - Premium Fashion Store</title>
+    <meta name="description" content="Discover luxury fashion at LUXE. Shop the latest trends in women's and men's fashion, accessories, and exclusive collections.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="top-bar">
+            <div class="container">
+                <p class="top-bar-message">Free Shipping on Orders Over $100 | Easy Returns</p>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="index.html">
+                            <h1>LUXE</h1>
+                            <span class="logo-tagline">Fashion</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <!-- Navigation Menu -->
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+                        <li><a href="#women" class="nav-link">Women</a></li>
+                        <li><a href="#men" class="nav-link">Men</a></li>
+                        <li><a href="#accessories" class="nav-link">Accessories</a></li>
+                        <li><a href="#sale" class="nav-link sale-link">Sale</a></li>
+                    </ul>
+                    
+                    <!-- Nav Actions -->
+                    <div class="nav-actions">
+                        <div class="search-container">
+                            <button class="search-btn" id="searchBtn" aria-label="Search">
+                                <i class="fas fa-search"></i>
+                            </button>
+                            <div class="search-box" id="searchBox">
+                                <input type="text" placeholder="Search products..." class="search-input">
+                                <button class="search-submit"><i class="fas fa-search"></i></button>
+                            </div>
+                        </div>
+                        
+                        <a href="#account" class="nav-icon" aria-label="Account">
+                            <i class="fas fa-user"></i>
+                        </a>
+                        
+                        <a href="#cart" class="nav-icon cart-icon" aria-label="Shopping Cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-badge" id="cartBadge">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-section">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-background">
+                    <div class="hero-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="hero-pattern"></div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="hero-label">Spring Collection 2024</span>
+                        <h2 class="hero-title">Elegance Redefined</h2>
+                        <p class="hero-subtitle">Discover our curated selection of premium fashion pieces that speak to your unique style</p>
+                        <div class="hero-cta">
+                            <a href="#products" class="btn btn-primary">Shop Collection</a>
+                            <a href="#trending" class="btn btn-secondary">View Lookbook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-background">
+                    <div class="hero-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="hero-pattern"></div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="hero-label">Limited Edition</span>
+                        <h2 class="hero-title">Summer Essentials</h2>
+                        <p class="hero-subtitle">Breathable fabrics and vibrant colors for the season ahead</p>
+                        <div class="hero-cta">
+                            <a href="#products" class="btn btn-primary">Explore Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="hero-slide">
+                <div class="hero-background">
+                    <div class="hero-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="hero-pattern"></div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="hero-label">Exclusive Offer</span>
+                        <h2 class="hero-title">Up to 40% Off</h2>
+                        <p class="hero-subtitle">Selected items from our premium collection</p>
+                        <div class="hero-cta">
+                            <a href="#sale" class="btn btn-primary">Shop Sale</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <div class="hero-controls">
+            <button class="hero-control prev" id="heroPrev" aria-label="Previous Slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="hero-control next" id="heroNext" aria-label="Next Slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <!-- Slider Indicators -->
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers">
+        <div class="container">
+            <div class="offers-grid">
+                <div class="offer-card offer-primary">
+                    <div class="offer-content">
+                        <span class="offer-label">Limited Time</span>
+                        <h3>Flash Sale</h3>
+                        <p>Up to 50% off select items</p>
+                        <div class="countdown" id="countdown">
+                            <div class="countdown-item">
+                                <span class="countdown-value" id="hours">23</span>
+                                <span class="countdown-label">Hours</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-value" id="minutes">45</span>
+                                <span class="countdown-label">Minutes</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-value" id="seconds">30</span>
+                                <span class="countdown-label">Seconds</span>
+                            </div>
+                        </div>
+                        <a href="#flash-sale" class="btn btn-light">Shop Now</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card offer-secondary">
+                    <div class="offer-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h4>Free Gift</h4>
+                    <p>With purchases over $200</p>
+                    <a href="#gift" class="offer-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="offer-card offer-secondary">
+                    <div class="offer-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h4>Free Shipping</h4>
+                    <p>On all orders over $100</p>
+                    <a href="#shipping" class="offer-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Collection</h2>
+                <p class="section-subtitle">Handpicked pieces for the discerning shopper</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+                            <i class="fas fa-tshirt product-icon"></i>
+                        </div>
+                        <span class="product-badge new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="1" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Blend Blouse</h3>
+                        <p class="product-description">Elegant ivory silk blend</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(124)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$189.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="1">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <i class="fas fa-vest product-icon"></i>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="2" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tailored Blazer</h3>
+                        <p class="product-description">Navy blue wool blend</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$299.00</span>
+                            <span class="price-original">$450.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="2">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                            <i class="fas fa-socks product-icon"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="3" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cashmere Sweater</h3>
+                        <p class="product-description">Soft camel cashmere</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">(67)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$349.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="3">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                            <i class="fas fa-hat-cowboy product-icon"></i>
+                        </div>
+                        <span class="product-badge trending">Trending</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="4" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wide Leg Trousers</h3>
+                        <p class="product-description">Black high-waisted</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$225.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="4">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);">
+                            <i class="fas fa-shoe-prints product-icon"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="5" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Ankle Boots</h3>
+                        <p class="product-description">Cognac Italian leather</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(203)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$420.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="5">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #fdcbf1 0%, #e6dee9 100%);">
+                            <i class="fas fa-gem product-icon"></i>
+                        </div>
+                        <span class="product-badge new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="6" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Midi Dress</h3>
+                        <p class="product-description">Emerald green silk</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">(92)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$389.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="6">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                            <i class="fas fa-user-tie product-icon"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="7" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oxford Dress Shirt</h3>
+                        <p class="product-description">White cotton poplin</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(145)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$129.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="7">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <i class="fas fa-briefcase product-icon"></i>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="8" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Tote Bag</h3>
+                        <p class="product-description">Classic tan leather</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(178)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$269.00</span>
+                            <span class="price-original">$380.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="8">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products Section -->
+    <section class="trending-section" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending Now</h2>
+                <p class="section-subtitle">What everyone's talking about</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Trending Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                            <i class="fas fa-glasses product-icon"></i>
+                        </div>
+                        <span class="product-badge trending">Hot</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="9" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oversized Sunglasses</h3>
+                        <p class="product-description">Black acetate frames</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(234)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$159.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="9">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Trending Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">
+                            <i class="fas fa-ring product-icon"></i>
+                        </div>
+                        <span class="product-badge trending">Hot</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="10" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Gold Chain Necklace</h3>
+                        <p class="product-description">14K gold plated</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(187)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$89.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="10">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Trending Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #fe8c00 0%, #f83600 100%);">
+                            <i class="fas fa-watch product-icon"></i>
+                        </div>
+                        <span class="product-badge trending">Hot</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="11" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Minimalist Watch</h3>
+                        <p class="product-description">Rose gold mesh band</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(312)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$199.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="11">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Trending Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #52c234 0%, #061700 100%);">
+                            <i class="fas fa-scarf product-icon"></i>
+                        </div>
+                        <span class="product-badge trending">Hot</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon quick-view" data-product="12" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="btn-icon add-wishlist" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Scarf</h3>
+                        <p class="product-description">Floral print silk</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">(98)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">$79.00</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-product-id="12">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="#all-trending" class="btn btn-outline">View All Trending Items</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2 class="newsletter-title">Join Our Fashion Community</h2>
+                    <p class="newsletter-subtitle">Subscribe to receive exclusive offers, style tips, and early access to new collections</p>
+                    <p class="newsletter-bonus"><i class="fas fa-gift"></i> Get 10% off your first order when you sign up</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            placeholder="Enter your email address" 
+                            class="newsletter-input" 
+                            id="newsletterEmail"
+                            required
+                        >
+                        <button type="submit" class="btn btn-primary newsletter-btn">
+                            Subscribe
+                        </button>
+                    </div>
+                    <p class="newsletter-privacy">
+                        <i class="fas fa-lock"></i> We respect your privacy. Unsubscribe anytime.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Column 1 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">About LUXE</h3>
+                    <p class="footer-description">
+                        Premium fashion destination for the modern, style-conscious individual. Curating timeless pieces and contemporary trends since 2020.
+                    </p>
+                    <div class="social-links">
+                        <a href="#facebook" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#instagram" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#twitter" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#pinterest" class="social-link" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Shop</h3>
+                    <ul class="footer-links">
+                        <li><a href="#women">Women's Fashion</a></li>
+                        <li><a href="#men">Men's Fashion</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#sale">Sale</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns & Exchanges</a></li>
+                        <li><a href="#size-guide">Size Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <span class="payment-label">We Accept:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-apple-pay"></i>
+                </div>
+                <p class="copyright">
+                    &copy; 2024 LUXE Fashion. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close Modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="product-placeholder" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+                        <i class="fas fa-tshirt product-icon"></i>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <h3 class="modal-title">Product Name</h3>
+                    <div class="modal-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-count">(124)</span>
+                    </div>
+                    <p class="modal-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elegant design with premium materials for the discerning shopper.
+                    </p>
+                    <div class="modal-price">
+                        <span class="price-current">$189.00</span>
+                    </div>
+                    <div class="modal-options">
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn active">S</button>
+                                <button class="size-btn">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <button class="color-btn active" style="background: #fff;" aria-label="White"></button>
+                                <button class="color-btn" style="background: #000;" aria-label="Black"></button>
+                                <button class="color-btn" style="background: #c9a876;" aria-label="Beige"></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-block">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span class="toast-message">Product added to cart!</span>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
